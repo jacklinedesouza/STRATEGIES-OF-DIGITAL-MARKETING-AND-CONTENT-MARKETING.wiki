@@ -1,0 +1,17 @@
+Welcome to the STRATEGIES-OF-DIGITAL-MARKETING-AND-CONTENT-MARKETING wiki!
+Digital marketing is an umbrella term for the targeted, measurable, and interactive marketing of products or services using digital technologies to reach and convert leads into customers and retain them.The key objective is to promote brands, build preference and increase sales through various digital marketing techniques. It is embodied by an extensive selection of service, product and brand marketing tactics, which mainly use the Internet as a core promotional medium, in addition to mobile and traditional TV and radio.
+
+Digital marketing activities are search engine optimization (SEO), search engine marketing (SEM), content marketing, influencer marketing, content automation, campaign marketing, and e-commerce marketing, social media marketing, social media optimisation, e-mail direct marketing, display advertising, e–books, optical disks and games, and any other form of digital media. It also extends to non-Internet channels that provide digital media, such as mobile phones (SMS and MMS), callback and on-hold mobile ring tones.
+
+The fundamental concept in digital marketing is based on the inbound marketing approach or generally it's called customer centric approach.
+To make B2B content marketing successful in 2016, you need to decide the strategies you are going to use, plan accordingly and know about the predictions of content marketing in this year. Here are some tips for you that would help you to succeed in B2B content marketing:-
+
+As Content marketing plays a vital role in the B2B marketing, it is essential to plan your content strategies for this New Year. In 2016, digital marketers will face many challenges in B2B content marketing. Before you think about new strategies, rethink and analyze the content marketing strategies that you have used in the previous year. Remove the unbeneficial things from your plan and add new innovative ideas. The success of your business/company depends on the content that you produce. So, give value to the content and make it preferable for the viewers to read.
+
+Many B2B marketers have understood the importance of content delivery. So they are creating more unique content and using it effectively for their business growth which has led to the heavy competition. To succeed in this situation, you need to have a documented content strategy and create more quality content. As a content marketer, you have to be clear that the main motive of content creation is to generate more leads and achieving more sales rate. Make sure that you use the right content format and expose your content in the right place.
+
+Think differently & innovatively and give something special in order to make your content stand out. Content creation is going to be more in this year so make your content interesting, valuable and unique to attract the customers. Concentrate on the target audience, reach your content to them and build strong relationship for gaining their attraction. Make use of content in the video and in addition to that you can add audio for making it more worthable.
+
+Expand your business in India and worldwide. Just get a membership in www.bizbilla.com to take your business to the next level.
+TAGS: b2b marketing, content marketing, digital marketing, digital marketing strategies
+POST A NEW COMMENT
